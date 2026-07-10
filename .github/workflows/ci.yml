@@ -37,7 +37,7 @@ jobs:
           name: coverage-report
           path: coverage.xml
           
-build:
+  build:
     needs: test
     runs-on: ubuntu-latest
     steps:
