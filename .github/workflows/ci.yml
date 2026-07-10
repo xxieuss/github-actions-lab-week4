@@ -20,6 +20,8 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run tests with coverage
+	env:
+          PYTHONPATH: .
         run: |
           pytest --cov=myapp --cov-fail-under=70 --cov-report=xml
 
